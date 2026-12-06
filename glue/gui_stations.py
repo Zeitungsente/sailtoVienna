@@ -1,4 +1,4 @@
-from pyWL.database import Line
+from db.database import Line
 
 class Stations:
     def get(self, line):

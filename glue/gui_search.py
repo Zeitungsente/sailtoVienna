@@ -1,6 +1,6 @@
 from math import radians, cos, sin, asin, sqrt
 
-from pyWL.database import Station
+from db.database import Station
 
 class Stops:
     def get(self, term):

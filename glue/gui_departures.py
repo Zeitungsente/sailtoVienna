@@ -1,7 +1,7 @@
 from operator import itemgetter
 
-from pyWL.realtime import Departures
-from pyWL.database import Station
+from pywl.realtime import Departures
+from db.database import Station
 
 
 class Deps:
