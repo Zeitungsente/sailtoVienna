@@ -16,7 +16,8 @@ pyWL
     git submodule init
     git submodule update pyWL
 
-see pyWL github project for howto import stations and add apikey
+see pyWL github project for howto import stations (no API key needed anymore),
+or simply run ./make-stations-db.sh
 
 Generic QML2 test gui
 ---------------------
@@ -39,3 +40,12 @@ Silica QML2 gui
     ln -s /home/nemo/<path-to-sailtovienna>/qml/silica/ /usr/share/harbour-sailtovienna/qml
     ln -s /home/nemo/<path-to-sailtovienna>/data/harbour-sailtovienna.png /usr/share/icons/hicolor/86x86/apps/
     ln -s /home/nemo/<path-to-sailtovienna>/data/harbour-sailtovienna.desktop /usr/share/applications/sailtoVienna.desktop
+
+Building an RPM (Sailfish SDK)
+------------------------------
+
+    git submodule update --init
+    ./make-stations-db.sh                  # downloads Wiener Linien reference data, creates pyWL/stations.db
+    sfdk config --push target SailfishOS-<version>-aarch64
+    sfdk build                             # result: RPMS/harbour-sailtovienna-*.noarch.rpm
+    sfdk deploy --sdk                      # or copy the rpm to the phone and use pkcon install-local
