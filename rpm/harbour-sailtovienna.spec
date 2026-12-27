@@ -1,6 +1,6 @@
 Name:       harbour-sailtovienna
 Summary:    Wiener Linien realtime departures
-Version:    0.2.0
+Version:    0.6.0
 Release:    1
 License:    GPLv3
 URL:        https://github.com/kelvan/sailtoVienna
